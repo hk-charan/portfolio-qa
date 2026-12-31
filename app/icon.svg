@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="hk-frame" x1="3" y1="3" x2="37" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065F46" />
+    </linearGradient>
+    <linearGradient id="hk-text" x1="10" y1="12" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="55%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065F46" />
+    </linearGradient>
+  </defs>
+
+  <!-- Top-Left Bracket -->
+  <path d="M4 13V6.6L6.6 4H13" stroke="url(#hk-frame)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6.2 9.2V6.2H9.2L6.2 9.2Z" fill="#047857" />
+
+  <!-- Top-Right Bracket -->
+  <path d="M27 4H33.4L36 6.6V13" stroke="url(#hk-frame)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33.8 9.2V6.2H30.8L33.8 9.2Z" fill="#047857" />
+
+  <!-- Bottom-Left Bracket -->
+  <path d="M4 27V33.4L6.6 36H13" stroke="url(#hk-frame)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6.2 30.8V33.8H9.2L6.2 30.8Z" fill="#047857" />
+
+  <!-- Bottom-Right Bracket -->
+  <path d="M27 36H33.4L36 33.4V27" stroke="url(#hk-frame)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33.8 30.8V33.8H30.8L33.8 30.8Z" fill="#047857" />
+
+  <!-- HK Monogram -->
+  <text
+    x="20"
+    y="25.2"
+    text-anchor="middle"
+    fill="url(#hk-text)"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="15.5"
+    font-weight="800"
+    letter-spacing="-0.6"
+  >HK</text>
+</svg>
