@@ -24,14 +24,14 @@ function subscribe(listener: () => void) {
 function getSnapshot(): Theme {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    return saved === "dark" ? "dark" : "light";
+    return saved === "light" ? "light" : "dark";
   } catch {
-    return "light";
+    return "dark";
   }
 }
 
 function getServerSnapshot(): Theme {
-  return "light";
+  return "dark";
 }
 
 function subscribeMounted() {
